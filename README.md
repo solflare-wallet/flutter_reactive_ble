@@ -1,6 +1,28 @@
 # Flutter reactive BLE library
 
+> **Solflare Fork**
+
 [![flutter_reactive_ble version](https://img.shields.io/pub/v/flutter_reactive_ble?label=flutter_reactive_ble)](https://pub.dev/packages/flutter_reactive_ble)
+
+## Why Solflare Needs This Fork
+
+This is a fork of [PhilipsHue/flutter_reactive_ble](https://github.com/PhilipsHue/flutter_reactive_ble) maintained by Solflare. The upstream repository is no longer actively maintained and has fallen behind on critical updates required for modern Flutter development.
+
+**Key changes in this fork:**
+
+| Version | Changes |
+|---------|---------|
+| **5.6.0** | Android SDK 36, AGP 8.7.3, Kotlin 1.9.24, Java 17, Gradle 8.9, rxandroidble 1.19.0 |
+| **5.5.0** | Dart 3 / Flutter 3 compatibility, protobuf 4.x |
+
+**Why these changes are necessary:**
+
+1. **Android SDK 36** - Required for targeting latest Android versions and publishing to Google Play with recent Flutter versions
+2. **Dart 3 / Flutter 3** - The upstream is pinned to `sdk: <3.0.0` which is incompatible with modern Flutter
+3. **Updated dependencies** - AGP 8.7+, Kotlin 1.9+, Java 17 are required for SDK 36 compatibility
+4. **protobuf 4.x** - Required for Dart 3 compatibility
+
+---
 
 Flutter library that handles BLE operations for multiple devices.
 
@@ -16,11 +38,7 @@ Setup melos to point to the dependencies in your local folder: `melos bootstrap`
 
 ### Android
 
-Library requires kotlin version `1.8.21`.
-
-### Update kotlin version
-
-To update the kotlin version open Android studio and go to `Tools > Kotlin > Configure Kotlin plugin updates` and update `Update channel` to `1.8.x`.
+Library requires Kotlin version `1.9.24` and Java 17.
 
 ## Features
 
@@ -239,7 +257,7 @@ On Android side we use the [RxAndroidBle](https://github.com/Polidea/RxAndroidBl
 
 A default workaround implementation in the Flutter app (needs to be in the Java / Kotlin part e.g. mainactivity) is shown below. For an example (in Java) see Polidea RxAndroidBle [sample](https://github.com/Polidea/RxAndroidBle/tree/master/sample/src/main/java/com/polidea/rxandroidble2/sample).
 
-BleException is coming from Polidea RxAndroidBle, so make sure your application declares the following depedency: `implementation "com.polidea.rxandroidble2:rxandroidble:1.11.1"`
+BleException is coming from Polidea RxAndroidBle, so make sure your application declares the following dependency: `implementation "com.polidea.rxandroidble2:rxandroidble:1.19.0"`
 
 ```kotlin
 RxJavaPlugins.setErrorHandler { throwable ->
