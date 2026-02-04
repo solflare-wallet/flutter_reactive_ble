@@ -1,3 +1,13 @@
+## 5.6.0
+
+* Bump Android compileSdk and targetSdk to 36 for latest Flutter compatibility.
+* Update Android Gradle Plugin to 8.7.3.
+* Update Kotlin to 1.9.24.
+* Update Java compatibility to Java 17.
+* Update rxandroidble to 1.19.0.
+* Update Gradle wrapper to 8.9.
+* Update test dependencies (JUnit 5.11.4, MockK 1.13.13, Truth 1.4.4).
+
 ## 5.5.0
 
 * Update flutter and protobuf version.

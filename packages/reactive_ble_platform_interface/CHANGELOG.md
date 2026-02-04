@@ -1,3 +1,7 @@
+## 5.6.0
+
+* Version bump to align with reactive_ble_mobile 5.6.0.
+
 ## 5.5.0
 
 * Update flutter version.
