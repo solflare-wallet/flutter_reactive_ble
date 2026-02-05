@@ -12,7 +12,7 @@ This is a fork of [PhilipsHue/flutter_reactive_ble](https://github.com/PhilipsHu
 
 | Version | Changes |
 |---------|---------|
-| **5.6.0** | Android SDK 36, AGP 8.7.3, Kotlin 1.9.24, Java 17, Gradle 8.9, rxandroidble 1.19.0 |
+| **5.6.0** | Android SDK 36, AGP 8.7.3, Kotlin 2.1.0, Java 17, Gradle 8.9, rxandroidble 1.19.0 |
 | **5.5.0** | Dart 3 / Flutter 3 compatibility, protobuf 4.x |
 
 **Why these changes are necessary:**
@@ -38,7 +38,7 @@ Setup melos to point to the dependencies in your local folder: `melos bootstrap`
 
 ### Android
 
-Library requires Kotlin version `1.9.24` and Java 17.
+Library requires Kotlin version `2.1.0` and Java 17.
 
 ## Features
 

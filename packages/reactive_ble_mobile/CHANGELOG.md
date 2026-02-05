@@ -2,7 +2,7 @@
 
 * Bump Android compileSdk and targetSdk to 36 for latest Flutter compatibility.
 * Update Android Gradle Plugin to 8.7.3.
-* Update Kotlin to 1.9.24.
+* Update Kotlin to 2.1.0.
 * Update Java compatibility to Java 17.
 * Update rxandroidble to 1.19.0.
 * Update Gradle wrapper to 8.9.
