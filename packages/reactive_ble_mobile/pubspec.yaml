@@ -5,8 +5,8 @@ homepage: https://github.com/PhilipsHue/flutter_reactive_ble
 publish_to: 'none'
 
 environment:
-  sdk: ">=3.0.0 <4.0.0"
-  flutter: ">=3.0.0"
+  sdk: ^3.11.0
+  flutter: ">=3.41.0"
 
 dependencies:
   flutter:
